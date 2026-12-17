@@ -5,15 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Renz Mariz G. Carilo, a Computer Science student showcasing projects, technical skills, and learning journey.">
   <title>Renz Mariz G. Carilo | Computer Science Student</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-  <nav class="navbar wrap" aria-label="Main">
-    <a href="#home" class="logo">MyPortfolio.</a>
-    <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+<header class="wrap">
+  <nav class="navbar" aria-label="Main">
+    <a href="#home" class="logo"><span id="clock"></span> MyPortfolio.</a>
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">â˜°</button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
@@ -24,124 +23,102 @@
   </nav>
 </header>
 
-<main>
-  <section id="home" class="hero wrap">
-    <div>
-      <p class="greet">Hello, I'm</p>
+<main class="wrap">
+  <section id="home">
+    <div class="panel hero">
+      <p class="muted">Hello, I'm</p>
       <h1>Renz Mariz G. Carilo</h1>
       <p class="role">Computer Science student exploring technology and building projects</p>
       <p class="muted">I am a Computer Science student interested in technology, software development, and continuously learning new skills through hands-on projects.</p>
-      <div class="buttons">
-        <a href="#projects" class="btn solid">View My Projects</a>
-        <a href="#contact" class="btn">Contact Me</a>
-      </div>
     </div>
-
-    <div class="stage" aria-hidden="true">
-      <div class="scene">
-        <div class="phone">
-          <p class="big">Projects</p>
-          <ul>
-            <li><b>READYLINK</b><span>Web system</span></li>
-            <li><b>GastoGuard</b><span>Mobile app</span></li>
-            <li><b>QuizBattle</b><span>Multiplayer quiz</span></li>
-          </ul>
-        </div>
-        <div class="glass id-card">
-          <i class="chip"></i>
-          <p class="big">BS Computer Science</p>
-          <p>Renz Mariz G. Carilo</p>
-        </div>
-        <div class="glass tag">github.com/zner07</div>
-        <div class="glass pill"><span>Web</span>Mobile</div>
-      </div>
+    <div class="pair">
+      <a class="tile" href="#projects"><i>â–¦</i>View My Projects</a>
+      <a class="tile" href="#contact"><i>âœ‰</i>Contact Me</a>
+    </div>
+    <div class="panel controls">
+      <button type="button" class="toggle" id="light" aria-pressed="false"><i>â˜€</i>Light mode</button>
+      <button type="button" class="toggle" id="calm" aria-pressed="false"><i>âŠ–</i>Calm mode</button>
+      <label class="slider">Background glow <input type="range" id="glow" min="0" max="100" value="55"></label>
     </div>
   </section>
 
-  <section id="about" class="section wrap">
+  <section id="about">
     <h2>About Me</h2>
-    <div class="bento">
-      <article class="panel light wide">
-        <h3>Introduction</h3>
-        <p>I enjoy exploring different areas of technology, building applications, solving problems, and improving my programming skills.</p>
-      </article>
-      <article class="panel">
-        <h3>Education</h3>
-        <p>Currently pursuing a Bachelor of Science in Computer Science.</p>
-      </article>
-      <article class="panel">
-        <h3>Areas of interest</h3>
-        <p>Software development, building applications, and problem solving.</p>
-      </article>
-      <article class="panel wide">
-        <h3>Learning goals</h3>
-        <p>Improving my programming skills and learning new things through hands-on projects.</p>
-      </article>
+    <div class="grid">
+      <article class="panel wide"><h3>Introduction</h3><p>I enjoy exploring different areas of technology, building applications, solving problems, and improving my programming skills.</p></article>
+      <article class="panel bright"><h3>Education</h3><p>Currently pursuing a Bachelor of Science in Computer Science.</p></article>
+      <article class="panel"><h3>Areas of interest</h3><p>Software development, building applications, and problem solving.</p></article>
+      <article class="panel wide"><h3>Learning goals</h3><p>Improving my programming skills and learning new things through hands-on projects.</p></article>
     </div>
   </section>
 
-  <section id="skills" class="section wrap">
+  <section id="skills">
     <h2>Technical Skills</h2>
-    <div class="skills">
-      <article class="panel"><h3>Programming languages</h3><ul class="chips"><li>Python</li><li>Dart</li><li>Kotlin</li><li>JavaScript</li><li>SQL</li></ul></article>
-      <article class="panel"><h3>Web development</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
-      <article class="panel"><h3>Mobile development</h3><ul class="chips"><li>Flutter</li><li>Kotlin</li></ul></article>
-      <article class="panel"><h3>Databases</h3><ul class="chips"><li>SQLite</li></ul></article>
-      <article class="panel"><h3>Tools and technologies</h3><ul class="chips"><li>Git</li><li>GitHub</li></ul></article>
-    </div>
-  </section>
-
-  <section id="projects" class="section wrap">
-    <h2>Featured Projects</h2>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="web" aria-pressed="false">Web</button>
-      <button type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
-    </div>
-    <div class="projects">
-      <!-- Preview image: put <img src="assets/readylink.png" alt="READYLINK screenshot"> inside .preview -->
-      <article class="panel project" data-type="web">
-        <div class="preview">READYLINK</div>
-        <h3>READYLINK</h3>
-        <p>An AI-assisted community disaster risk identification and reporting web system.</p>
-        <p class="tech">Node.js, Express, SQLite</p>
-        <!-- Replace with the repository link -->
-        <a class="btn" href="https://github.com/zner07/Aberya_ReadyLink" target="_blank" rel="noopener noreferrer" aria-label="GitHub for READYLINK">GitHub</a>
-      </article>
-      <article class="panel project" data-type="mobile">
-        <div class="preview">GastoGuard</div>
-        <h3>GastoGuard</h3>
-        <p>An offline student budget tracking mobile application.</p>
-        <p class="tech">Flutter, Dart, SQLite</p>
-        <a class="btn" href="https://github.com/Anicakim13/GastoGuard" target="_blank" rel="noopener noreferrer" aria-label="GitHub for GastoGuard">GitHub</a>
-      </article>
-      <article class="panel project" data-type="mobile">
-        <div class="preview">QuizBattle</div>
-        <h3>QuizBattle</h3>
-        <p>A multiplayer quiz application with local network connectivity.</p>
-        <p class="tech">Kotlin, Android, Room</p>
-        <a class="btn" href="https://github.com/zner07/QuizBattleApp" target="_blank" rel="noopener noreferrer" aria-label="GitHub for QuizBattle">GitHub</a>
-      </article>
-    </div>
-  </section>
-
-  <section id="contact" class="section wrap">
-    <div class="panel light contact">
-      <h2>Contact Me</h2>
-      <p>I am open to learning opportunities, collaboration, and internship opportunities.</p>
-      <div class="buttons">
-        <a class="btn solid" href="https://github.com/zner07" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-        <span class="btn pending">LinkedIn: coming soon</span>
-        <a class="btn" href="mailto:renzmarizcarillo@gmail.com" aria-label="Email me">Email Me</a>
+    <p class="muted">Tap a switch to light up a category.</p>
+    <div class="panel">
+      <div class="switches">
+        <button type="button" class="toggle" data-cat="lang" aria-pressed="false"><i>{ }</i>Programming Languages</button>
+        <button type="button" class="toggle" data-cat="web" aria-pressed="false"><i>&lt;/&gt;</i>Web Development</button>
+        <button type="button" class="toggle" data-cat="mobile" aria-pressed="false"><i>â–¯</i>Mobile Development</button>
+        <button type="button" class="toggle" data-cat="data" aria-pressed="false"><i>â‰¡</i>Databases</button>
+        <button type="button" class="toggle" data-cat="tools" aria-pressed="false"><i>âš™</i>Tools and Technologies</button>
       </div>
+      <ul class="chips">
+        <li data-in="lang">Python</li>
+        <li data-in="lang mobile">Dart</li>
+        <li data-in="lang mobile">Kotlin</li>
+        <li data-in="lang web">JavaScript</li>
+        <li data-in="lang data">SQL</li>
+        <li data-in="web">HTML</li>
+        <li data-in="web">CSS</li>
+        <li data-in="mobile">Flutter</li>
+        <li data-in="data">SQLite</li>
+        <li data-in="tools">Git</li>
+        <li data-in="tools">GitHub</li>
+      </ul>
     </div>
   </section>
+
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <p class="muted">Open a notification to see more.</p>
+
+    <details class="panel" name="project" open>
+      <summary><i>R</i><span><b>READYLINK</b><small>Web system</small></span></summary>
+      <p>An AI-assisted community disaster risk identification and reporting web system.</p>
+      <p class="tech">Node.js, Express, SQLite</p>
+      <a class="btn" href="https://github.com/zner07/Aberya_ReadyLink" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </details>
+
+    <details class="panel" name="project">
+      <summary><i>G</i><span><b>GastoGuard</b><small>Mobile app</small></span></summary>
+      <p>An offline student budget tracking mobile application.</p>
+      <p class="tech">Flutter, Dart, SQLite</p>
+      <a class="btn" href="https://github.com/Anicakim13/GastoGuard" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </details>
+
+    <details class="panel" name="project">
+      <summary><i>Q</i><span><b>QuizBattle</b><small>Multiplayer quiz</small></span></summary>
+      <p>A multiplayer quiz application with local network connectivity.</p>
+      <p class="tech">Kotlin, Android, Room</p>
+      <a class="btn" href="https://github.com/zner07/QuizBattleApp" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </details>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p class="muted">I am open to learning opportunities, collaboration, and internship opportunities.</p>
+    <div class="pair">
+      <a class="tile on" href="https://github.com/zner07" target="_blank" rel="noopener noreferrer"><i>â†—</i>GitHub Profile</a>
+      <div class="tile"><i>in</i>LinkedIn: coming soon</div>
+      <a class="tile" href="mailto:renzmarizcarillo@gmail.com"><i>@</i>Email Me</a>
+    </div>
+  </section>
+
 </main>
 
-<footer class="wrap">&copy; 2026 Renz Mariz G. Carilo. All rights reserved.</footer>
+<footer class="wrap muted">&copy; 2026 Renz Mariz G. Carilo. All rights reserved.</footer>
 <script src="js/script.js"></script>
 </body>
 </html>
-
-
-
